@@ -24,7 +24,6 @@ Sitedeki **sarı kesikli çerçeveli** alanlar bu bilgilerle doldurulacak. Bilgi
 - [ ] **Hafriyat:** temel-bodrum kazısı, altyapı kazısı, dolgu-sıkıştırma, kaya kırma, döküm sahasına taşıma — yapılmayan var mı, eklenecek var mı?
 - [ ] **Nakliyat:** kum, çakıl, mıcır, stabilize, moloz, iş makinesi taşıma (lowbed var mı?)
 - [ ] **İnşaat:** konut, ticari, kaba inşaat, altyapı, yıkım — müteahhitlik mi, taşeronluk mu, ikisi de mi?
-- [ ] **Turizm:** tam olarak ne yapılıyor? Personel servisi, öğrenci servisi, transfer, tur? (Firma unvanındaki "turizm" ifadesinin karşılığı netleşmeli)
 - [ ] Kamu ihalelerine giriliyor mu?
 - [ ] Hizmet verilen bölgeler (il, ilçeler, il dışı)
 - [ ] Malzeme satışı var mı? (kum, mıcır vb. kendi ocağı/satışı)
@@ -36,7 +35,7 @@ Sitedeki **sarı kesikli çerçeveli** alanlar bu bilgilerle doldurulacak. Bilgi
 - [ ] Çalışan sayısı (isteğe bağlı)
 
 ## 5. Makine parkı (adetleri ile)
-- [ ] Paletli ekskavatör, lastikli ekskavatör, damperli kamyon, loder, dozer, greyder, silindir, kırıcı, beko-loder, lowbed, otobüs, midibüs…
+- [ ] Paletli ekskavatör, lastikli ekskavatör, damperli kamyon, loder, dozer, greyder, silindir, kırıcı, beko-loder, lowbed, çekici…
 - [ ] Varsa marka/model (ör. CAT 330, Komatsu PC300)
 - [ ] Makinelerin **kendi çekilmiş** fotoğrafları (firma logolu araçlar çok etkili olur)
 
@@ -51,7 +50,6 @@ Her proje için:
 ## 7. Belgeler (sitede yalnızca gerçekten sahip olunanlar kalacak)
 - [ ] ISO 9001 / ISO 14001 / ISO 45001
 - [ ] K1 / K2 / K3 yetki belgesi (nakliyat)
-- [ ] D2 yetki belgesi (turizm taşımacılığı)
 - [ ] Müteahhitlik yetki belgesi ve grubu
 - [ ] Hafriyat taşıma ruhsatı / belediye izinleri, izinli döküm sahası anlaşması
 - [ ] Sigorta (işveren mali sorumluluk, araç kasko vb.)
