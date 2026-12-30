@@ -5,7 +5,7 @@ Sitedeki **sarı kesikli çerçeveli** alanlar bu bilgilerle doldurulacak. Bilgi
 
 ## 1. Kurumsal kimlik
 - [ ] Logo (vektör: AI / SVG / PDF; yoksa yüksek çözünürlüklü PNG). Logo yoksa sitedeki geçici işaret kullanılabilir mi?
-- [ ] Kurumsal renkler (varsa). Şu anki taslak: antrasit + iş makinesi sarısı
+- [ ] Kurumsal renkler (varsa). Şu anki taslak: antrasit + sarı
 - [ ] Kuruluş yılı
 - [ ] Kısa firma hikâyesi: kim kurdu, nasıl başladı, bugün ne yapıyor (3–5 cümle yeterli)
 - [ ] Yönetici / kurucu adı ve izin verirse fotoğrafı (isteğe bağlı)
@@ -16,43 +16,40 @@ Sitedeki **sarı kesikli çerçeveli** alanlar bu bilgilerle doldurulacak. Bilgi
 - [ ] Sabit hat varsa numarası
 - [ ] WhatsApp için 0533 601 78 68 kullanılsın mı?
 - [ ] Çalışma saatleri (taslak: Pzt–Cmt 08:00–18:00)
-- [ ] Şantiye / makine park yeri farklı bir adreste mi?
+- [ ] Şantiye veya satış ofisi farklı bir adreste mi?
 - [ ] Google İşletme Profili var mı? (yoksa açılması önerilir — yerel aramada en önemli kalem)
 - [ ] Sosyal medya hesapları (Instagram, Facebook, LinkedIn, YouTube)
 
 ## 3. Hizmetler (her birini onaylasın / düzeltsin)
-- [ ] **Hafriyat:** temel-bodrum kazısı, altyapı kazısı, dolgu-sıkıştırma, kaya kırma, döküm sahasına taşıma — yapılmayan var mı, eklenecek var mı?
-- [ ] **Nakliyat:** kum, çakıl, mıcır, stabilize, moloz, iş makinesi taşıma (lowbed var mı?)
-- [ ] **İnşaat:** konut, ticari, kaba inşaat, altyapı, yıkım — müteahhitlik mi, taşeronluk mu, ikisi de mi?
+- [ ] Sitede şu an 6 başlık var: Konut Projeleri, Ticari Yapılar, Kaba İnşaat & Betonarme, Anahtar Teslim, Kat Karşılığı & Kentsel Dönüşüm, Tadilat & Güçlendirme. Yapılmayanlar çıkarılacak, eksikler eklenecek.
+- [ ] Müteahhit olarak mı, taşeron olarak mı, ikisi de mi çalışılıyor?
+- [ ] Kendi projelerini yapıp satıyorlar mı? (satıştaki daireler bölümü eklenebilir)
 - [ ] Kamu ihalelerine giriliyor mu?
 - [ ] Hizmet verilen bölgeler (il, ilçeler, il dışı)
-- [ ] Malzeme satışı var mı? (kum, mıcır vb. kendi ocağı/satışı)
 
 ## 4. Rakamlar (sitede şu an örnek değerler var)
 - [ ] Kaç yıllık tecrübe
-- [ ] Yaklaşık tamamlanan iş / proje sayısı
-- [ ] Toplam iş makinesi ve araç sayısı
-- [ ] Çalışan sayısı (isteğe bağlı)
+- [ ] Tamamlanan proje sayısı
+- [ ] Teslim edilen daire / bağımsız bölüm sayısı
+- [ ] Toplam inşaat alanı (m²)
+- [ ] Çalışan / mühendis sayısı (isteğe bağlı)
 
-## 5. Makine parkı (adetleri ile)
-- [ ] Paletli ekskavatör, lastikli ekskavatör, damperli kamyon, loder, dozer, greyder, silindir, kırıcı, beko-loder, lowbed, çekici…
-- [ ] Varsa marka/model (ör. CAT 330, Komatsu PC300)
-- [ ] Makinelerin **kendi çekilmiş** fotoğrafları (firma logolu araçlar çok etkili olur)
+## 5. Ekipman (isteğe bağlı)
+- [ ] Kendi kule vinci, kalıp sistemi, iş makinesi vb. varsa kısaca; sitede ayrı bölüm gerekirse eklenir
 
 ## 6. Projeler / referanslar (en az 4–6 iş)
 Her proje için:
 - [ ] Proje adı veya tanımı, konumu (ilçe), yılı
-- [ ] Ölçü (m³ kazı, m² inşaat, km hat, sefer sayısı vb.)
+- [ ] Ölçü (daire sayısı, kat sayısı, m² inşaat alanı)
+- [ ] Durumu: tamamlandı mı, devam ediyor mu?
 - [ ] İşveren (adı yazılabilir mi? izin gerekli)
 - [ ] 2–5 fotoğraf (önce/sonra varsa harika)
 - [ ] Çalışılan tanınmış firmalar / kurumlar — logolarının sitede kullanımına izin var mı?
 
 ## 7. Belgeler (sitede yalnızca gerçekten sahip olunanlar kalacak)
 - [ ] ISO 9001 / ISO 14001 / ISO 45001
-- [ ] K1 / K2 / K3 yetki belgesi (nakliyat)
 - [ ] Müteahhitlik yetki belgesi ve grubu
-- [ ] Hafriyat taşıma ruhsatı / belediye izinleri, izinli döküm sahası anlaşması
-- [ ] Sigorta (işveren mali sorumluluk, araç kasko vb.)
+- [ ] Sigorta (işveren mali sorumluluk, yapı sigortası vb.)
 
 ## 8. Görseller
 - [ ] Ana sayfa için 1–2 adet geniş, yüksek çözünürlüklü saha fotoğrafı (yatay)
@@ -65,4 +62,4 @@ Her proje için:
 - [ ] info@tunsan.com.tr aktif mi? Form mesajları hangi adrese/numaraya düşsün?
 - [ ] KVKK aydınlatma metni var mı? (yoksa hazırlanması gerekir)
 - [ ] İngilizce sürüm istenir mi?
-- [ ] Fiyat listesi sitede yer alsın mı (ör. sefer/ton fiyatı) yoksa "teklif alın" mı kalsın?
+- [ ] Fiyat listesi sitede yer alsın mı (ör. m² fiyatı) yoksa "teklif alın" mı kalsın?
