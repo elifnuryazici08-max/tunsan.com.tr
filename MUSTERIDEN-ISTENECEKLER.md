@@ -12,7 +12,7 @@ Sitedeki **sarı kesikli çerçeveli** alanlar bu bilgilerle doldurulacak. Bilgi
 - [ ] Vergi dairesi ve vergi no (alt bilgi ve KVKK metni için)
 
 ## 2. Adres ve iletişim
-- [ ] **İl ve ilçe** (Mimar Sinan Mah. Menderes Cad. No:49 — hangi il/ilçe? Harita buna göre eklenecek)
+- [x] **İl ve ilçe:** Körfez / Kocaeli (siteye ve haritaya eklendi)
 - [ ] Sabit hat varsa numarası
 - [ ] WhatsApp için 0533 601 78 68 kullanılsın mı?
 - [ ] Çalışma saatleri (taslak: Pzt–Cmt 08:00–18:00)

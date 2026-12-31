@@ -203,7 +203,7 @@ p{margin:0 0 1em}
 .kunye dd{margin:0;font-weight:600}
 .kunye a{text-decoration:none;border-bottom:2px solid var(--sari)}
 .harita{border-radius:var(--r);overflow:hidden;min-height:420px;background:var(--kum) repeating-linear-gradient(45deg,transparent 0 22px,rgba(0,0,0,.025) 22px 44px)}
-.harita iframe{width:100%;height:100%;border:0;min-height:420px}
+.harita iframe{display:block;width:100%;height:100%;border:0;min-height:420px}
 .harita__bos{height:100%;min-height:420px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:var(--gri);font-weight:600}
 .harita__bos svg{width:48px;height:48px;fill:var(--sari)}
 
